@@ -19,7 +19,7 @@ def test_training_reduces_error():
 
     trained = train_mlp(
         X, y, hidden_dim=16, epochs=100, batch_size=4,
-        learning_rate=0.01, seed=1,
+        learning_rate=0.01, seed=1
     )
     predictions = predict_mlp(trained, X, batch_size=2)
     error_after = np.mean((predictions - y) ** 2)
@@ -30,5 +30,14 @@ def test_training_reduces_error():
 
 
 def test_invalid_training_shapes():
+    settings = dict(
+        hidden_dim=16, epochs=1, batch_size=4,
+        learning_rate=0.01, seed=1
+    )
     with pytest.raises(ValueError):
-        train_mlp(np.zeros((3, 2)), np.zeros(2), epochs=1)
+        train_mlp(np.zeros((3, 2)), np.zeros(2), **settings)
+    with pytest.raises(ValueError):
+        train_mlp(
+            np.zeros((3, 2)), np.zeros(3),
+            validation=(np.zeros((2, 3)), np.zeros(2)), **settings
+        )
