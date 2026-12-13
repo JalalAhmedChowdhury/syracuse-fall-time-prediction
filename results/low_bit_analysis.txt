@@ -1,0 +1,7 @@
+Training integers with fall time 1: 175,047 of 350,000 (50.01%)
+Training median of log fall times: 0
+Odd residue classes in training: 32,768 of 32,768
+Residue classes satisfying the conditions: 30,254
+Main test integers covered by the proposition: 62,777 of 75,000 (83.70%)
+Higher-range test integers covered by the proposition: 92,326 of 100,000 (92.33%)
+Correct predictions in every complete block above 1,000,001: at least 30,254 of 32,768 (92.33%)
