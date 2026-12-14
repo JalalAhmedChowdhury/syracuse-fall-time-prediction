@@ -11,7 +11,7 @@ where $`\nu_2(r)`$ is the largest nonnegative integer $a$ such that $`2^a`$ divi
 For odd $`n\ge3`$, let $`n_0=n`$ and $`n_{j+1}=\mathrm{Syr}(n_j)`$. The **fall time** of $n$ is
 
 ```math
-\sigma(n)=\min\{j\ge1:n_j<n\},
+\sigma(n)=\min\{j\ge1:n_j < n\},
 ```
 
 with $`\sigma(n)=\infty`$ if the orbit never falls below $n$. For instance,
